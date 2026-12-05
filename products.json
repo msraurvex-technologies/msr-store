@@ -1,67 +1,562 @@
 [
-  {"id":"cpu-i3-2100","category":"CPU","brand":"Intel","name":"Intel Core i3-2100 (2nd Gen)","price":2500,"image":"images/i3-2100.png"},
-  {"id":"cpu-i5-750","category":"CPU","brand":"Intel","name":"Intel Core i5-750 (1st Gen)","price":2000,"image":"images/i5-750.png"},
-  {"id":"cpu-i5-3470","category":"CPU","brand":"Intel","name":"Intel Core i5-3470 (3rd Gen)","price":3500,"image":"images/i5-3470.png"},
-  {"id":"cpu-i5-6500","category":"CPU","brand":"Intel","name":"Intel Core i5-6500 (6th Gen)","price":5500,"image":"images/i5-6500.png"},
-  {"id":"cpu-i5-8400","category":"CPU","brand":"Intel","name":"Intel Core i5-8400 (8th Gen)","price":8500,"image":"images/i5-8400.png"},
-  {"id":"cpu-i5-10400","category":"CPU","brand":"Intel","name":"Intel Core i5-10400 (10th Gen)","price":10500,"image":"images/i5-10400.png"},
-  {"id":"cpu-i5-12400","category":"CPU","brand":"Intel","name":"Intel Core i5-12400 (12th Gen)","price":13500,"image":"images/i5-12400.png"},
-  {"id":"cpu-i5-14400","category":"CPU","brand":"Intel","name":"Intel Core i5-14400 (14th Gen)","price":16500,"image":"images/i5-14400.png"},
-  {"id":"cpu-i3-10100","category":"CPU","brand":"Intel","name":"Intel Core i3-10100 (10th Gen)","price":7500,"image":"images/i3-10100.png"},
-  {"id":"cpu-i3-12100","category":"CPU","brand":"Intel","name":"Intel Core i3-12100 (12th Gen)","price":9500,"image":"images/i3-12100.png"},
-  {"id":"cpu-i7-8700","category":"CPU","brand":"Intel","name":"Intel Core i7-8700 (8th Gen)","price":14000,"image":"images/i7-8700.png"},
-  {"id":"cpu-i7-12700","category":"CPU","brand":"Intel","name":"Intel Core i7-12700 (12th Gen)","price":22000,"image":"images/i7-12700.png"},
-  {"id":"cpu-i7-14700","category":"CPU","brand":"Intel","name":"Intel Core i7-14700 (14th Gen)","price":30000,"image":"images/i7-14700.png"},
-  {"id":"cpu-i9-9900k","category":"CPU","brand":"Intel","name":"Intel Core i9-9900K (9th Gen)","price":24000,"image":"images/i9-9900k.png"},
-  {"id":"cpu-i9-12900k","category":"CPU","brand":"Intel","name":"Intel Core i9-12900K (12th Gen)","price":38000,"image":"images/i9-12900k.png"},
-  {"id":"cpu-i9-14900k","category":"CPU","brand":"Intel","name":"Intel Core i9-14900K (14th Gen)","price":52000,"image":"images/i9-14900k.png"},
-
-  {"id":"cpu-r3-3200g","category":"CPU","brand":"AMD","name":"AMD Ryzen 3 3200G","price":4500,"image":"images/ryzen3-3200g.png"},
-  {"id":"cpu-r3-4100","category":"CPU","brand":"AMD","name":"AMD Ryzen 3 4100","price":6000,"image":"images/ryzen3-4100.png"},
-  {"id":"cpu-r5-3600","category":"CPU","brand":"AMD","name":"AMD Ryzen 5 3600","price":7500,"image":"images/ryzen5-3600.png"},
-  {"id":"cpu-r5-5600","category":"CPU","brand":"AMD","name":"AMD Ryzen 5 5600","price":11000,"image":"images/ryzen5-5600.png"},
-  {"id":"cpu-r5-7600","category":"CPU","brand":"AMD","name":"AMD Ryzen 5 7600","price":16000,"image":"images/ryzen5-7600.png"},
-  {"id":"cpu-r7-5800x","category":"CPU","brand":"AMD","name":"AMD Ryzen 7 5800X","price":18000,"image":"images/ryzen7-5800x.png"},
-  {"id":"cpu-r7-7700","category":"CPU","brand":"AMD","name":"AMD Ryzen 7 7700","price":24000,"image":"images/ryzen7-7700.png"},
-  {"id":"cpu-r9-5900x","category":"CPU","brand":"AMD","name":"AMD Ryzen 9 5900X","price":28000,"image":"images/ryzen9-5900x.png"},
-  {"id":"cpu-r9-7950x","category":"CPU","brand":"AMD","name":"AMD Ryzen 9 7950X","price":45000,"image":"images/ryzen9-7950x.png"},
-
-  {"id":"gpu-gtx1650","category":"GPU","brand":"NVIDIA","name":"NVIDIA GTX 1650 4GB","price":9000,"image":"images/gtx1650.png"},
-  {"id":"gpu-gtx1660s","category":"GPU","brand":"NVIDIA","name":"NVIDIA GTX 1660 Super 6GB","price":14000,"image":"images/gtx1660s.png"},
-  {"id":"gpu-rtx3050","category":"GPU","brand":"NVIDIA","name":"NVIDIA RTX 3050 8GB","price":17000,"image":"images/rtx3050.png"},
-  {"id":"gpu-rtx3060","category":"GPU","brand":"NVIDIA","name":"NVIDIA RTX 3060 12GB","price":26000,"image":"images/rtx3060.png"},
-  {"id":"gpu-rtx4060","category":"GPU","brand":"NVIDIA","name":"NVIDIA RTX 4060 8GB","price":30000,"image":"images/rtx4060.png"},
-  {"id":"gpu-rtx4060ti","category":"GPU","brand":"NVIDIA","name":"NVIDIA RTX 4060 Ti 16GB","price":42000,"image":"images/rtx4060ti.png"},
-  {"id":"gpu-rtx4070s","category":"GPU","brand":"NVIDIA","name":"NVIDIA RTX 4070 Super 12GB","price":62000,"image":"images/rtx4070s.png"},
-  {"id":"gpu-rtx4080","category":"GPU","brand":"NVIDIA","name":"NVIDIA RTX 4080 16GB","price":115000,"image":"images/rtx4080.png"},
-  {"id":"gpu-rtx4090","category":"GPU","brand":"NVIDIA","name":"NVIDIA RTX 4090 24GB","price":175000,"image":"images/rtx4090.png"},
-
-  {"id":"ram-8ddr4","category":"RAM","brand":"Generic","name":"8GB DDR4 RAM","price":1500,"image":"images/ram8.png"},
-  {"id":"ram-16ddr4","category":"RAM","brand":"Generic","name":"16GB DDR4 RAM","price":2800,"image":"images/ram16.png"},
-  {"id":"ram-16ddr5","category":"RAM","brand":"Generic","name":"16GB DDR5 Gaming RAM","price":4999,"image":"images/ram16-ddr5.png"},
-  {"id":"ram-32ddr5","category":"RAM","brand":"Generic","name":"32GB DDR5 Gaming RAM","price":8999,"image":"images/ram32-ddr5.png"},
-
-  {"id":"ssd-256","category":"SSD","brand":"Generic","name":"256GB SATA SSD","price":1800,"image":"images/ssd256.png"},
-  {"id":"ssd-512","category":"SSD","brand":"Generic","name":"512GB NVMe SSD","price":2800,"image":"images/ssd512.png"},
-  {"id":"ssd-1tb","category":"SSD","brand":"Generic","name":"1TB NVMe SSD","price":5999,"image":"images/ssd1tb.png"},
-  {"id":"ssd-2tb","category":"SSD","brand":"Generic","name":"2TB NVMe SSD","price":10999,"image":"images/ssd2tb.png"},
-
-  {"id":"mon-19","category":"MONITOR","brand":"Generic","name":"19-inch LED Monitor","price":2500,"image":"images/mon19.png"},
-  {"id":"mon-22","category":"MONITOR","brand":"Generic","name":"22-inch Full HD Monitor","price":5000,"image":"images/mon22.png"},
-  {"id":"mon-24-144","category":"MONITOR","brand":"Generic","name":"24-inch 144Hz Gaming Monitor","price":9999,"image":"images/mon24.png"},
-  {"id":"mon-27","category":"MONITOR","brand":"Generic","name":"27-inch IPS Monitor","price":16999,"image":"images/mon27.png"},
-  {"id":"mon-32-4k","category":"MONITOR","brand":"Generic","name":"32-inch 4K Monitor","price":35000,"image":"images/mon32-4k.png"},
-  {"id":"mon-34-uw","category":"MONITOR","brand":"Generic","name":"34-inch Ultrawide 165Hz Monitor","price":50000,"image":"images/mon34.png"},
-
-  {"id":"kb-normal","category":"KEYBOARD","brand":"Generic","name":"Normal USB Keyboard","price":400,"image":"images/kb-normal.png"},
-  {"id":"kb-wireless","category":"KEYBOARD","brand":"Generic","name":"Wireless Keyboard & Mouse Combo","price":1200,"image":"images/kb-combo.png"},
-  {"id":"kb-mech","category":"KEYBOARD","brand":"Generic","name":"Mechanical Gaming Keyboard","price":2999,"image":"images/kb-mech.png"},
-  {"id":"mouse-normal","category":"MOUSE","brand":"Generic","name":"Normal Optical Mouse","price":250,"image":"images/mouse-normal.png"},
-  {"id":"mouse-gaming","category":"MOUSE","brand":"Generic","name":"RGB Gaming Mouse","price":1499,"image":"images/mouse-gaming.png"},
-
-  {"id":"psu-230-450","category":"PSU","brand":"Generic","name":"450W Normal PSU (230V)","price":2000,"image":"images/psu450.png"},
-  {"id":"psu-650g","category":"PSU","brand":"Generic","name":"650W 80+ Gaming PSU","price":4999,"image":"images/psu650.png"},
-  {"id":"psu-750g","category":"PSU","brand":"Generic","name":"750W 80+ Gold PSU","price":7500,"image":"images/psu750.png"},
-  {"id":"psu-wide-600","category":"PSU","brand":"Generic","name":"600W Wide-Range PSU (100–240V, high voltage safe)","price":5500,"image":"images/psu-wide.png"},
-  {"id":"ups-1kva","category":"PSU","brand":"Generic","name":"1KVA Online UPS (power cut / voltage fluctuation backup)","price":6500,"image":"images/ups1kva.png"}
+  {
+    "id": "cpu-i3-2100",
+    "category": "CPU",
+    "brand": "Intel",
+    "name": "Intel Core i3-2100 (2nd Gen)",
+    "price": 2500,
+    "image": ""
+  },
+  {
+    "id": "cpu-i5-750",
+    "category": "CPU",
+    "brand": "Intel",
+    "name": "Intel Core i5-750 (1st Gen)",
+    "price": 2000,
+    "image": ""
+  },
+  {
+    "id": "cpu-i5-3470",
+    "category": "CPU",
+    "brand": "Intel",
+    "name": "Intel Core i5-3470 (3rd Gen)",
+    "price": 3500,
+    "image": ""
+  },
+  {
+    "id": "cpu-i5-6500",
+    "category": "CPU",
+    "brand": "Intel",
+    "name": "Intel Core i5-6500 (6th Gen)",
+    "price": 5500,
+    "image": ""
+  },
+  {
+    "id": "cpu-i5-8400",
+    "category": "CPU",
+    "brand": "Intel",
+    "name": "Intel Core i5-8400 (8th Gen)",
+    "price": 8500,
+    "image": ""
+  },
+  {
+    "id": "cpu-i5-10400",
+    "category": "CPU",
+    "brand": "Intel",
+    "name": "Intel Core i5-10400 (10th Gen)",
+    "price": 10500,
+    "image": ""
+  },
+  {
+    "id": "cpu-i5-12400",
+    "category": "CPU",
+    "brand": "Intel",
+    "name": "Intel Core i5-12400 (12th Gen)",
+    "price": 13500,
+    "image": "intel i5.png"
+  },
+  {
+    "id": "cpu-i5-14400",
+    "category": "CPU",
+    "brand": "Intel",
+    "name": "Intel Core i5-14400 (14th Gen)",
+    "price": 16500,
+    "image": ""
+  },
+  {
+    "id": "cpu-i3-10100",
+    "category": "CPU",
+    "brand": "Intel",
+    "name": "Intel Core i3-10100 (10th Gen)",
+    "price": 7500,
+    "image": ""
+  },
+  {
+    "id": "cpu-i3-12100",
+    "category": "CPU",
+    "brand": "Intel",
+    "name": "Intel Core i3-12100 (12th Gen)",
+    "price": 9500,
+    "image": ""
+  },
+  {
+    "id": "cpu-i7-8700",
+    "category": "CPU",
+    "brand": "Intel",
+    "name": "Intel Core i7-8700 (8th Gen)",
+    "price": 14000,
+    "image": ""
+  },
+  {
+    "id": "cpu-i7-12700",
+    "category": "CPU",
+    "brand": "Intel",
+    "name": "Intel Core i7-12700 (12th Gen)",
+    "price": 22000,
+    "image": ""
+  },
+  {
+    "id": "cpu-i7-14700",
+    "category": "CPU",
+    "brand": "Intel",
+    "name": "Intel Core i7-14700 (14th Gen)",
+    "price": 30000,
+    "image": ""
+  },
+  {
+    "id": "cpu-i9-9900k",
+    "category": "CPU",
+    "brand": "Intel",
+    "name": "Intel Core i9-9900K (9th Gen)",
+    "price": 24000,
+    "image": ""
+  },
+  {
+    "id": "cpu-i9-12900k",
+    "category": "CPU",
+    "brand": "Intel",
+    "name": "Intel Core i9-12900K (12th Gen)",
+    "price": 38000,
+    "image": ""
+  },
+  {
+    "id": "cpu-i9-14900k",
+    "category": "CPU",
+    "brand": "Intel",
+    "name": "Intel Core i9-14900K (14th Gen)",
+    "price": 52000,
+    "image": ""
+  },
+  {
+    "id": "cpu-r3-3200g",
+    "category": "CPU",
+    "brand": "AMD",
+    "name": "AMD Ryzen 3 3200G",
+    "price": 4500,
+    "image": ""
+  },
+  {
+    "id": "cpu-r3-4100",
+    "category": "CPU",
+    "brand": "AMD",
+    "name": "AMD Ryzen 3 4100",
+    "price": 6000,
+    "image": ""
+  },
+  {
+    "id": "cpu-r5-3600",
+    "category": "CPU",
+    "brand": "AMD",
+    "name": "AMD Ryzen 5 3600",
+    "price": 7500,
+    "image": ""
+  },
+  {
+    "id": "cpu-r5-5600",
+    "category": "CPU",
+    "brand": "AMD",
+    "name": "AMD Ryzen 5 5600",
+    "price": 11000,
+    "image": "ryzen 5.png"
+  },
+  {
+    "id": "cpu-r5-7600",
+    "category": "CPU",
+    "brand": "AMD",
+    "name": "AMD Ryzen 5 7600",
+    "price": 16000,
+    "image": ""
+  },
+  {
+    "id": "cpu-r7-5800x",
+    "category": "CPU",
+    "brand": "AMD",
+    "name": "AMD Ryzen 7 5800X",
+    "price": 18000,
+    "image": ""
+  },
+  {
+    "id": "cpu-r7-7700",
+    "category": "CPU",
+    "brand": "AMD",
+    "name": "AMD Ryzen 7 7700",
+    "price": 24000,
+    "image": ""
+  },
+  {
+    "id": "cpu-r9-5900x",
+    "category": "CPU",
+    "brand": "AMD",
+    "name": "AMD Ryzen 9 5900X",
+    "price": 28000,
+    "image": ""
+  },
+  {
+    "id": "cpu-r9-7950x",
+    "category": "CPU",
+    "brand": "AMD",
+    "name": "AMD Ryzen 9 7950X",
+    "price": 45000,
+    "image": ""
+  },
+  {
+    "id": "gpu-gtx1650",
+    "category": "GPU",
+    "brand": "NVIDIA",
+    "name": "NVIDIA GTX 1650 4GB",
+    "price": 9000,
+    "image": ""
+  },
+  {
+    "id": "gpu-gtx1660s",
+    "category": "GPU",
+    "brand": "NVIDIA",
+    "name": "NVIDIA GTX 1660 Super 6GB",
+    "price": 14000,
+    "image": ""
+  },
+  {
+    "id": "gpu-rtx3050",
+    "category": "GPU",
+    "brand": "NVIDIA",
+    "name": "NVIDIA RTX 3050 8GB",
+    "price": 17000,
+    "image": ""
+  },
+  {
+    "id": "gpu-rtx3060",
+    "category": "GPU",
+    "brand": "NVIDIA",
+    "name": "NVIDIA RTX 3060 12GB",
+    "price": 26000,
+    "image": ""
+  },
+  {
+    "id": "gpu-rtx4060",
+    "category": "GPU",
+    "brand": "NVIDIA",
+    "name": "NVIDIA RTX 4060 8GB",
+    "price": 30000,
+    "image": "graphics card.png"
+  },
+  {
+    "id": "gpu-rtx4060ti",
+    "category": "GPU",
+    "brand": "NVIDIA",
+    "name": "NVIDIA RTX 4060 Ti 16GB",
+    "price": 42000,
+    "image": ""
+  },
+  {
+    "id": "gpu-rtx4070s",
+    "category": "GPU",
+    "brand": "NVIDIA",
+    "name": "NVIDIA RTX 4070 Super 12GB",
+    "price": 62000,
+    "image": ""
+  },
+  {
+    "id": "gpu-rtx4080",
+    "category": "GPU",
+    "brand": "NVIDIA",
+    "name": "NVIDIA RTX 4080 16GB",
+    "price": 115000,
+    "image": ""
+  },
+  {
+    "id": "gpu-rtx4090",
+    "category": "GPU",
+    "brand": "NVIDIA",
+    "name": "NVIDIA RTX 4090 24GB",
+    "price": 175000,
+    "image": ""
+  },
+  {
+    "id": "ram-8ddr4",
+    "category": "RAM",
+    "brand": "Generic",
+    "name": "8GB DDR4 RAM",
+    "price": 1500,
+    "image": ""
+  },
+  {
+    "id": "ram-16ddr4",
+    "category": "RAM",
+    "brand": "Generic",
+    "name": "16GB DDR4 RAM",
+    "price": 2800,
+    "image": ""
+  },
+  {
+    "id": "ram-16ddr5",
+    "category": "RAM",
+    "brand": "Generic",
+    "name": "16GB DDR5 Gaming RAM",
+    "price": 4999,
+    "image": "16gb ram.png"
+  },
+  {
+    "id": "ram-32ddr5",
+    "category": "RAM",
+    "brand": "Generic",
+    "name": "32GB DDR5 Gaming RAM",
+    "price": 8999,
+    "image": "32gb ram.png"
+  },
+  {
+    "id": "ssd-256",
+    "category": "SSD",
+    "brand": "Generic",
+    "name": "256GB SATA SSD",
+    "price": 1800,
+    "image": ""
+  },
+  {
+    "id": "ssd-512",
+    "category": "SSD",
+    "brand": "Generic",
+    "name": "512GB NVMe SSD",
+    "price": 2800,
+    "image": ""
+  },
+  {
+    "id": "ssd-1tb",
+    "category": "SSD",
+    "brand": "Generic",
+    "name": "1TB NVMe SSD",
+    "price": 5999,
+    "image": "ssd 1tb.png"
+  },
+  {
+    "id": "ssd-2tb",
+    "category": "SSD",
+    "brand": "Generic",
+    "name": "2TB NVMe SSD",
+    "price": 10999,
+    "image": "ssd 2tb.png"
+  },
+  {
+    "id": "mon-19",
+    "category": "MONITOR",
+    "brand": "Generic",
+    "name": "19-inch LED Monitor",
+    "price": 2500,
+    "image": ""
+  },
+  {
+    "id": "mon-22",
+    "category": "MONITOR",
+    "brand": "Generic",
+    "name": "22-inch Full HD Monitor",
+    "price": 5000,
+    "image": ""
+  },
+  {
+    "id": "mon-24-144",
+    "category": "MONITOR",
+    "brand": "Generic",
+    "name": "24-inch 144Hz Gaming Monitor",
+    "price": 9999,
+    "image": "23 inch monitor.png"
+  },
+  {
+    "id": "mon-27",
+    "category": "MONITOR",
+    "brand": "Generic",
+    "name": "27-inch IPS Monitor",
+    "price": 16999,
+    "image": "27 inch monitor.png"
+  },
+  {
+    "id": "mon-32-4k",
+    "category": "MONITOR",
+    "brand": "Generic",
+    "name": "32-inch 4K Monitor",
+    "price": 35000,
+    "image": ""
+  },
+  {
+    "id": "mon-34-uw",
+    "category": "MONITOR",
+    "brand": "Generic",
+    "name": "34-inch Ultrawide 165Hz Monitor",
+    "price": 50000,
+    "image": ""
+  },
+  {
+    "id": "kb-normal",
+    "category": "KEYBOARD",
+    "brand": "Generic",
+    "name": "Normal USB Keyboard",
+    "price": 400,
+    "image": ""
+  },
+  {
+    "id": "kb-wireless",
+    "category": "KEYBOARD",
+    "brand": "Generic",
+    "name": "Wireless Keyboard & Mouse Combo",
+    "price": 1200,
+    "image": ""
+  },
+  {
+    "id": "kb-mech",
+    "category": "KEYBOARD",
+    "brand": "Generic",
+    "name": "Mechanical Gaming Keyboard",
+    "price": 2999,
+    "image": "mechanical keyboard.png"
+  },
+  {
+    "id": "mouse-normal",
+    "category": "MOUSE",
+    "brand": "Generic",
+    "name": "Normal Optical Mouse",
+    "price": 250,
+    "image": ""
+  },
+  {
+    "id": "mouse-gaming",
+    "category": "MOUSE",
+    "brand": "Generic",
+    "name": "RGB Gaming Mouse",
+    "price": 1499,
+    "image": "mouse.png"
+  },
+  {
+    "id": "psu-230-450",
+    "category": "PSU",
+    "brand": "Generic",
+    "name": "450W Normal PSU (230V)",
+    "price": 2000,
+    "image": ""
+  },
+  {
+    "id": "psu-650g",
+    "category": "PSU",
+    "brand": "Generic",
+    "name": "650W 80+ Gaming PSU",
+    "price": 4999,
+    "image": "power supply.png"
+  },
+  {
+    "id": "psu-750g",
+    "category": "PSU",
+    "brand": "Generic",
+    "name": "750W 80+ Gold PSU",
+    "price": 7500,
+    "image": ""
+  },
+  {
+    "id": "psu-wide-600",
+    "category": "PSU",
+    "brand": "Generic",
+    "name": "600W Wide-Range PSU (100–240V, high voltage safe)",
+    "price": 5500,
+    "image": ""
+  },
+  {
+    "id": "ups-1kva",
+    "category": "PSU",
+    "brand": "Generic",
+    "name": "1KVA Online UPS (power cut / voltage fluctuation backup)",
+    "price": 6500,
+    "image": ""
+  },
+  {
+    "id": "cpu-i5-13400",
+    "category": "CPU",
+    "brand": "Intel",
+    "name": "Intel Core i5-13400 (13th Gen)",
+    "price": 15500,
+    "image": ""
+  },
+  {
+    "id": "cpu-i7-13700",
+    "category": "CPU",
+    "brand": "Intel",
+    "name": "Intel Core i7-13700 (13th Gen)",
+    "price": 27000,
+    "image": ""
+  },
+  {
+    "id": "cpu-i9-13900k",
+    "category": "CPU",
+    "brand": "Intel",
+    "name": "Intel Core i9-13900K (13th Gen)",
+    "price": 45000,
+    "image": ""
+  },
+  {
+    "id": "cpu-r7-8700g",
+    "category": "CPU",
+    "brand": "AMD",
+    "name": "AMD Ryzen 7 8700G (with iGPU)",
+    "price": 26000,
+    "image": ""
+  },
+  {
+    "id": "cpu-r9-7900x",
+    "category": "CPU",
+    "brand": "AMD",
+    "name": "AMD Ryzen 9 7900X",
+    "price": 38000,
+    "image": ""
+  },
+  {
+    "id": "gpu-gtx1080",
+    "category": "GPU",
+    "brand": "NVIDIA",
+    "name": "NVIDIA GTX 1080 8GB",
+    "price": 22000,
+    "image": ""
+  },
+  {
+    "id": "gpu-rtx3070",
+    "category": "GPU",
+    "brand": "NVIDIA",
+    "name": "NVIDIA RTX 3070 8GB",
+    "price": 38000,
+    "image": ""
+  },
+  {
+    "id": "mon-24-75",
+    "category": "MONITOR",
+    "brand": "Generic",
+    "name": "24-inch 75Hz Full HD Monitor",
+    "price": 7500,
+    "image": "23 inch monitor.png"
+  },
+  {
+    "id": "mon-27-165",
+    "category": "MONITOR",
+    "brand": "Generic",
+    "name": "27-inch 165Hz Gaming Monitor",
+    "price": 21000,
+    "image": "27 inch monitor.png"
+  },
+  {
+    "id": "psu-850g",
+    "category": "PSU",
+    "brand": "Generic",
+    "name": "850W 80+ Gold PSU",
+    "price": 9500,
+    "image": ""
+  },
+  {
+    "id": "cabinet",
+    "category": "ACCESSORY",
+    "brand": "Generic",
+    "name": "Premium Gaming Cabinet",
+    "price": 6999,
+    "image": "cabinet.png"
+  },
+  {
+    "id": "gpu-radeon",
+    "category": "GPU",
+    "brand": "AMD",
+    "name": "AMD Radeon Graphics",
+    "price": 24999,
+    "image": "amd radeon.png"
+  }
 ]
