@@ -21,9 +21,9 @@
   {"id": "cpu-r5-5600", "category": "CPU", "brand": "AMD", "name": "AMD Ryzen 5 5600", "price": 11000, "image": "ryzen 5.png"},
   {"id": "cpu-r5-7600", "category": "CPU", "brand": "AMD", "name": "AMD Ryzen 5 7600", "price": 16000, "image": "assets/cpu-r5-7600.jpg"},
   {"id": "cpu-r7-5800x", "category": "CPU", "brand": "AMD", "name": "AMD Ryzen 7 5800X", "price": 18000, "image": "assets/cpu-r7-5800x.png"},
-  {"id": "cpu-r7-7700", "category": "CPU", "brand": "AMD", "name": "AMD Ryzen 7 7700", "price": 24000, "image": ""},"assets/amd-ryzen-7-7000-series.jpg"}
-  {"id": "cpu-r9-5900x", "category": "CPU", "brand": "AMD", "name": "AMD Ryzen 9 5900X", "price": 28000, "image": ""},"assets/amd-ryzen-9-5000-series.jpg"}
-  {"id": "cpu-r9-7950x", "category": "CPU", "brand": "AMD", "name": "AMD Ryzen 9 7950X", "price": 45000, "image": ""},"assets/amd-ryzen-9-7000-series.jpg"}
+  {"id": "cpu-r7-7700", "category": "CPU", "brand": "AMD", "name": "AMD Ryzen 7 7700", "price": 24000, "image": ""},"assets/amd-ryzen-7-7000-series.jpg"},
+  {"id": "cpu-r9-5900x", "category": "CPU", "brand": "AMD", "name": "AMD Ryzen 9 5900X", "price": 28000, "image": ""},"assets/amd-ryzen-9-5000-series.jpg"},
+  {"id": "cpu-r9-7950x", "category": "CPU", "brand": "AMD", "name": "AMD Ryzen 9 7950X", "price": 45000, "image": ""},"assets/amd-ryzen-9-7000-series.jpg"},
   {"id": "gpu-gtx1650", "category": "GPU", "brand": "NVIDIA", "name": "NVIDIA GTX 1650 4GB", "price": 9000, "image": "assets/gpu-gtx1650.jpg"},
   {"id": "gpu-gtx1660s", "category": "GPU", "brand": "NVIDIA", "name": "NVIDIA GTX 1660 Super 6GB", "price": 14000, "image": "assets/gpu-gtx1660s.jpg"},
   {"id": "gpu-rtx3050", "category": "GPU", "brand": "NVIDIA", "name": "NVIDIA RTX 3050 8GB", "price": 17000, "image": "assets/gpu-rtx3050.jpg"},
@@ -75,5 +75,5 @@
   {"id": "cpu-ryzen7-7000", "category": "CPU", "brand": "AMD", "name": "AMD Ryzen 7 7000 Series Processor", "price": 70,000, "image": "assets/amd-ryzen-7-7000-series.jpg"},
   {"id": "gpu-asus-tuf-rtx3060", "category": "GPU", "brand": "ASUS", "name": "ASUS TUF Gaming GeForce RTX 3060 OC 12GB", "price": 80,000, "image": "assets/asus-tuf-rtx-3060-oc-12gb.jpg"},
   {"id": "cpu-intel-i9-9th", "category": "CPU", "brand": "Intel", "name": "Intel Core i9 9th Gen Unlocked Processor", "price": 1,00,000, "image": "assets/intel-core-i9-9th-gen-unlocked.jpg"},
-  {"id": "monitor-generic", "category": "MONITOR", "brand": "Generic", "name": "LED Monitor", "price": 50,000, "image": "assets/led-monitor.jpg"}
+  {"id": "monitor-generic", "category": "MONITOR", "brand": "Generic", "name": "LED Monitor", "price": 50,000, "image": "assets/led-monitor.jpg"},
 ]
